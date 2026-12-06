@@ -14,8 +14,7 @@ from transformers import Sam3Model, Sam3Processor
 from transformers.models.sam3.modeling_sam3 import Sam3ViTLayer
 from peft import LoraConfig, get_peft_model
 
-ROOT=Path(r'E:/program/little51/dinov3-course')
-DEFAULT_DATA=ROOT/'notebooks/04_deepseek/data/kvasir-seg/Kvasir-SEG'
+DEFAULT_DATA=Path('../04_deepseek/data/kvasir-seg/Kvasir-SEG')
 MODEL='jetjodh/sam3'
 # Rebuild 2-D position ids for non-native resolution (verified with Transformers5.22).
 _orig_layer_forward=Sam3ViTLayer.forward
